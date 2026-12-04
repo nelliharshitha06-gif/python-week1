@@ -1,0 +1,8 @@
+x=print(int(12.5))
+y=print(float(26))
+z=print(str(98))
+a=print(bool(0))
+print(type(x))
+print(type(y))
+print(type(z))
+print(type(a))

@@ -1,0 +1,9 @@
+x=10
+y='h'
+z='10.5'
+u='hun'
+print(x,y,z,u)
+print(type(x))
+print(type(y))
+print(type(z))
+print(type(u))
